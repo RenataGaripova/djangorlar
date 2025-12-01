@@ -9,6 +9,8 @@ from .views import (
     LessonViewSet
 )
 
+app_name = "courses"
+
 v1_router = DefaultRouter()
 v1_router.register(
     "courses",
